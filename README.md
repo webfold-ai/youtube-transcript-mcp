@@ -1,5 +1,7 @@
 # youtube-transcript-mcp
 
+![youtube-transcript-mcp](assets/social-card.png)
+
 A Rust MCP server, HTTP service and command-line tool that fetches the transcript of a YouTube video.
 
 ## Status
